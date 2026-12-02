@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /research_statement_long.pdf$
